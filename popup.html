@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <style>
+        body {
+            width: 300px;
+            padding: 20px;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            margin: 0;
+        }
+        
+        .header {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        
+        .header h1 {
+            font-size: 18px;
+            margin: 0;
+            color: #ffd700;
+        }
+        
+        .header p {
+            font-size: 12px;
+            margin: 5px 0 0 0;
+            opacity: 0.9;
+        }
+        
+        .status {
+            background: rgba(255,255,255,0.1);
+            padding: 15px;
+            border-radius: 10px;
+            margin-bottom: 15px;
+        }
+        
+        .status h3 {
+            margin: 0 0 10px 0;
+            font-size: 14px;
+        }
+        
+        .status p {
+            margin: 5px 0;
+            font-size: 12px;
+        }
+        
+        .button {
+            background: rgba(255,255,255,0.2);
+            border: none;
+            color: white;
+            padding: 10px 15px;
+            border-radius: 5px;
+            cursor: pointer;
+            width: 100%;
+            font-size: 12px;
+            margin-bottom: 10px;
+            transition: background 0.3s ease;
+        }
+        
+        .button:hover {
+            background: rgba(255,255,255,0.3);
+        }
+        
+        .footer {
+            text-align: center;
+            font-size: 10px;
+            opacity: 0.7;
+            margin-top: 15px;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>🎯 Happy Solutions</h1>
+        <p>Chrome Search Extension</p>
+    </div>
+    
+    <div class="status">
+        <h3>📊 Extension Status</h3>
+        <p>✅ Ready to search Google</p>
+        <p>✅ Auto-extract results</p>
+        <p>✅ Copy to website</p>
+    </div>
+    
+    <button class="button" id="searchGoogle">🔍 Search Google</button>
+    <button class="button" id="extractResults">📋 Extract Results</button>
+    <button class="button" id="openWebsite">🌐 Open Website</button>
+    
+    <div class="footer">
+        <p>Made with ❤️ for learning</p>
+    </div>
+    
+    <script src="popup.js"></script>
+</body>
+</html>

@@ -1,0 +1,35 @@
+{
+  "manifest_version": 3,
+  "name": "Happy Solutions - Chrome Search Extension",
+  "version": "1.0",
+  "description": "Automatically search Google in Chrome and copy answers to Happy Solutions website",
+  "permissions": [
+    "tabs",
+    "activeTab",
+    "scripting"
+  ],
+  "host_permissions": [
+    "https://www.google.com/*",
+    "https://google.com/*"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Happy Solutions"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://www.google.com/*", "https://google.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_end"
+    }
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "web_accessible_resources": [
+    {
+      "resources": ["injected.js"],
+      "matches": ["https://www.google.com/*", "https://google.com/*"]
+    }
+  ]
+}

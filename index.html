@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Solutions - AI Question Solver</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <div class="logo">
+                <i class="fas fa-lightbulb"></i>
+                <h1>Happy Solutions</h1>
+            </div>
+            <p class="tagline">Your AI-powered problem solver for any subject</p>
+        </header>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <div class="question-section">
+                <div class="input-container">
+                    <textarea 
+                        id="questionInput" 
+                        placeholder="Ask me anything! Type your question here..."
+                        rows="4"
+                    ></textarea>
+                    <button id="askButton" class="ask-button">
+                        <i class="fas fa-paper-plane"></i>
+                        <span>Get Solution</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Loading Animation -->
+            <div id="loadingAnimation" class="loading-container hidden">
+                <div class="loading-spinner">
+                    <div class="spinner"></div>
+                </div>
+                <p class="loading-text">Analyzing your question...</p>
+                <div class="loading-dots">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+
+            <!-- Answer Section -->
+            <div id="answerSection" class="answer-section hidden">
+                <div class="answer-header">
+                    <i class="fas fa-check-circle"></i>
+                    <h3>Solution Found!</h3>
+                </div>
+                <div id="answerContent" class="answer-content">
+                    <!-- Answer will be inserted here -->
+                </div>
+                <button id="newQuestionButton" class="new-question-btn">
+                    <i class="fas fa-plus"></i>
+                    Ask Another Question
+                </button>
+            </div>
+
+            <!-- Features Section -->
+            <div class="features-section">
+                <h2>Why Choose Happy Solutions?</h2>
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <i class="fas fa-brain"></i>
+                        <h3>AI-Powered</h3>
+                        <p>Advanced AI technology provides accurate solutions</p>
+                    </div>
+                    <div class="feature-card">
+                        <i class="fas fa-book"></i>
+                        <h3>All Subjects</h3>
+                        <p>Mathematics, Science, Literature, History and more</p>
+                    </div>
+                    <div class="feature-card">
+                        <i class="fas fa-clock"></i>
+                        <h3>Instant Results</h3>
+                        <p>Get answers in seconds with our fast processing</p>
+                    </div>
+                    <div class="feature-card">
+                        <i class="fas fa-graduation-cap"></i>
+                        <h3>Educational</h3>
+                        <p>Learn while solving with detailed explanations</p>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>&copy; 2024 Happy Solutions. Made with ❤️ for learning.</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
